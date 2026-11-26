@@ -17,5 +17,7 @@ class HelloWorldTest {
             "Hello World from Java, GitHub and Jenkins!",
             result
         );
+        
+        System.out.println("Fun");
     }
 }
